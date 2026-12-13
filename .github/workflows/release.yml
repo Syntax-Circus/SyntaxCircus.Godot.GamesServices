@@ -58,16 +58,16 @@ jobs:
         run: |
           sdkmanager "platforms;android-36" "build-tools;34.0.0"
           if ($LASTEXITCODE -ne 0) { throw 'Android SDK installation failed' }
-      - name: Install verified Godot 4.7.2
+      - name: Install verified Godot 4.8
         run: |
           $archive = Join-Path $env:RUNNER_TEMP 'godot.zip'
-          Invoke-WebRequest 'https://github.com/godotengine/godot/releases/download/4.7.2-stable/Godot_v4.7.2-stable_win64.exe.zip' -OutFile $archive
-          if ((Get-FileHash $archive -Algorithm SHA256).Hash.ToLowerInvariant() -ne '731980f9608d61333e5baf54a2ef17210acc7a538446c0cb9969f002aca1e953') {
+          Invoke-WebRequest 'https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_win64.exe.zip' -OutFile $archive
+          if ((Get-FileHash $archive -Algorithm SHA256).Hash.ToLowerInvariant() -ne 'a7e86c1dcbf8a1846f5f26c3d35a2bdd222459b5fc74c52f13f4422941e38001') {
             throw 'Godot archive checksum mismatch'
           }
           $directory = Join-Path $env:RUNNER_TEMP 'godot'
           Expand-Archive $archive $directory
-          "GODOT_PATH=$(Join-Path $directory 'Godot_v4.7.2-stable_win64.exe')" >> $env:GITHUB_ENV
+          "GODOT_PATH=$(Join-Path $directory 'Godot_v4.8-stable_win64.exe')" >> $env:GITHUB_ENV
       - name: Test release packaging
         run: ./automation/tests/test_package_release.ps1
       - name: Build and test tagged source

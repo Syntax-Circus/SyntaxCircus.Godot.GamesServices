@@ -7,7 +7,7 @@
 .PARAMETER Version
     Release version. Defaults to the version in addons/syntaxcircus_games/plugin.cfg.
 .PARAMETER GodotPath
-    Godot 4.7.2 editor executable for the GDScript tests. Defaults to $env:GODOT_PATH.
+    Godot 4.8 editor executable for the GDScript tests. Defaults to $env:GODOT_PATH.
 .PARAMETER SkipTests
     Skip the Kotlin and GDScript tests (the build still runs).
 .PARAMETER DryRun

@@ -79,7 +79,7 @@ func _get_android_manifest_application_element_contents(platform: EditorExportPl
 
 ## Writes (or removes) the string resource in the generated Gradle project. A file of its own, so the game's strings.xml is never touched.
 func _export_begin(features: PackedStringArray, is_debug: bool, path: String, flags: int) -> void:
-	var directory := ProjectSettings.globalize_path("res://android/build/res/values")
+	var directory := ProjectSettings.globalize_path("res://android/build/dataLib/src/main/res/values")
 	var file_path := directory.path_join(RESOURCE_FILE)
 	var xml := resource_xml_for(String(get_option(OPTION_APP_ID)))
 	if xml.is_empty():
