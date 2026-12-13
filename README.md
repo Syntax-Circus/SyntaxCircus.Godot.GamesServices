@@ -56,7 +56,7 @@ func make_games_service() -> RefCounted:
 ./publish.ps1 -DryRun        # builds the AAR, runs tests, writes dist/<version>/ (zip + manifest.json)
 ```
 
-Needs JDK 17 and the Android SDK (`ANDROID_HOME`), Godot 4.7.2 for the GDScript tests.
+Needs JDK 17 and the Android SDK (`ANDROID_HOME`), Godot 4.8 for the GDScript tests.
 
 ## Releases
 

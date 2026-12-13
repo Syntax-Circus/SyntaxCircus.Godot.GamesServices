@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Godot 4.8. **Requires 4.8 or later on Android**: the export plugin writes the project id resource to the 4.8 Gradle
+  layout (`android/build/dataLib/src/main/res/values`).
+
 - Release workflow: avoid the retired Android SDK `tools` package when building tagged releases.
 
 ## 0.1.2 (2026-10-14)

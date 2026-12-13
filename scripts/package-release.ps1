@@ -50,7 +50,7 @@ $manifest = [ordered]@{
     archive = $archiveName
     archive_sha256 = (Get-FileHash -LiteralPath $archive -Algorithm SHA256).Hash.ToLowerInvariant()
     license = 'MIT'
-    godot = '4.7'
+    godot = '4.8'
     notes = 'Copied byte for byte into a game under addons/syntaxcircus_games. The Android plugin singleton is SyntaxCircusGames; the iOS adapter drives the GameCenterKit singleton, which the game vendors separately. Exclude addons/syntaxcircus_games/** from the exported PCK.'
     files = $entries
 }
