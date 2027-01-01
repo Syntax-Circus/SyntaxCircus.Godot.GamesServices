@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Apple: Game Center's communications failure ("... an error communicating with the server.") is now `unavailable`
+  instead of `failed`, so a queued score is no longer counted toward giving up.
 - Godot 4.8. **Requires 4.8 or later on Android**: the export plugin writes the project id resource to the 4.8 Gradle
   layout (`android/build/dataLib/src/main/res/values`).
 
