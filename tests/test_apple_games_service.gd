@@ -125,6 +125,7 @@ func test_error_classification() -> void:
 	check(Apple.classify("The Internet connection appears to be offline.") == "unavailable", "Offline wording is unavailable")
 	check(Apple.classify("The request timed out.") == "unavailable", "Timeouts are unavailable")
 	check(Apple.classify("A network error occurred") == "unavailable", "Network wording is unavailable")
+	check(Apple.classify("The requested operation could not be completed due to an error communicating with the server.") == "unavailable", "GKError communications failure is unavailable")
 	check(Apple.classify("The requested operation could not be completed because the local player has not been authenticated.") == "signed_out", "Not authenticated is signed_out")
 	check(Apple.classify("Player cancelled sign in") == "signed_out", "Cancelled sign in is signed_out")
 	check(Apple.classify("The leaderboard id is not recognised") == "failed", "An unknown board is failed, not retried forever as unavailable")

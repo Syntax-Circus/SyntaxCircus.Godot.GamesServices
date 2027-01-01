@@ -5,7 +5,7 @@ extends "res://addons/syntaxcircus_games/games_service.gd"
 ## clear network wording is unavailable (kept and retried), only clear not-authenticated or cancelled wording is signed_out, and
 ## everything else is failed. The wording is a heuristic and is re-checked on a device.
 const SINGLETON := "GameCenterKit"
-const NETWORK_WORDS := ["network", "internet", "offline", "connection", "timed out", "timeout", "communications", "connectivity"]
+const NETWORK_WORDS := ["network", "internet", "offline", "connection", "timed out", "timeout", "communicat", "connectivity"]
 const SIGNED_OUT_WORDS := ["not been authenticated", "not authenticated", "not signed in", "cancelled", "canceled", "sign in", "authenticate"]
 
 var _kit: Object

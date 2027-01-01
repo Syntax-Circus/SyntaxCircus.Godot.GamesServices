@@ -21,6 +21,11 @@ The result codes are the point: **offline is `unavailable`** (keep the item and 
 sign-in is `signed_out`, and `failed` is reserved for errors that will not fix themselves (unknown board id, developer
 error). A game queue built on this can retry safely.
 
+**Apple is a best guess.** GameCenterKit reports an error string, not a code, so the Apple adapter sorts failures by
+English wording (`classify()` in `apple_games_service.gd`). Network and communication wording is `unavailable`, sign-in
+and cancel wording is `signed_out`, and anything else is `failed`. Game Center messages in other languages may not match,
+so a temporary error can come back as `failed`. Don't drop a score after only a few attempts.
+
 ## Using it in a game
 
 1. Copy `addons/syntaxcircus_games/` into your project (or take the release zip and its `manifest.json` and verify the
